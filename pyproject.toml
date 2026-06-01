@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "semantic-capture-diff"
+version = "0.1.0"
+description = "Pluggable semantic capture and diff framework for Kubernetes platforms"
+requires-python = ">=3.9"
+dependencies = ["PyYAML>=6.0"]
+
+[project.scripts]
+scd = "scd.cli:main"
+
+[tool.setuptools]
+packages = ["scd", "scd.plugins", "scd.plugins.kubernetes"]
