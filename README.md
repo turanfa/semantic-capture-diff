@@ -167,4 +167,4 @@ Contributions, issues, and design feedback are welcome once the project structur
 
 ## License
 
-License to be finalized before the first tagged release.
+Licensed under the Apache License 2.0.
